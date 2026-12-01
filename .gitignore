@@ -31,6 +31,16 @@ experiment_outputs/
 *.nc
 *.png
 *.gif
-py-torch/courses/STAT41140-AI for Weather and Climate/homework4/data/hly2075.csv
 
 .vscode
+
+# Large / regenerable data (keep on disk, never commit)
+01-physical-meteorology/textbook/
+01-physical-meteorology/weeks/*/data/
+02-ai-weather-climate/hw4-gnn/data/
+06-presentations/*.pptx
+*.pt
+*.pth
+*.npy
+*.npz
+*.tif
